@@ -1,0 +1,501 @@
+Patient_ID,Heart_Rate,Systolic_BP,Temperature_C,Feedback
+P001,98.0,137,37.3,"Feeling much better, no concerns."
+P002,88.0,110,37.8,Patient reports mild chest pain after walking.
+P003,74.0,128,38.4,"Recovering well, vitals are stable."
+P004,102.0,125,36.1,"Sudden spike in temperature, feeling cold."
+P005,67.0,122,38.8,Persistent cough and fatigue noted.
+P006,80.0,119,38.2,Patient reports mild chest pain after walking.
+P007,98.0,126,36.3,Experiencing dizziness and slight nausea.
+P008,78.0,112,,"Sudden spike in temperature, feeling cold."
+P009,82.0,147,39.2,Patient reports mild chest pain after walking.
+P010,70.0,99,36.2,Experiencing dizziness and slight nausea.
+P011,70.0,143,37.0,Persistent cough and fatigue noted.
+P012,83.0,94,38.8,Complaining of severe headache and blurry vision.
+P013,95.0,125,38.6,Patient reports mild chest pain after walking.
+P014,99.0,123,36.6,"Feeling much better, no concerns."
+P015,83.0,141,,Patient reports mild chest pain after walking.
+P016,,120,37.3,Complaining of severe headache and blurry vision.
+P017,81.0,99,37.7,Experiencing dizziness and slight nausea.
+P018,61.0,147,38.2,"Normal follow-up, patient is asymptomatic."
+P019,,108,37.3,"Recovering well, vitals are stable."
+P020,103.0,147,37.6,"Normal follow-up, patient is asymptomatic."
+P021,89.0,121,38.6,"Sudden spike in temperature, feeling cold."
+P022,97.0,90,,"Normal follow-up, patient is asymptomatic."
+P023,61.0,145,36.9,"Normal follow-up, patient is asymptomatic."
+P024,80.0,94,,"Recovering well, vitals are stable."
+P025,92.0,134,39.1,"Sudden spike in temperature, feeling cold."
+P026,71.0,93,37.8,"Feeling much better, no concerns."
+P027,81.0,105,37.9,Persistent cough and fatigue noted.
+P028,103.0,113,36.4,"Feeling much better, no concerns."
+P029,84.0,105,37.6,"Normal follow-up, patient is asymptomatic."
+P030,,144,37.9,Patient reports mild chest pain after walking.
+P031,86.0,91,36.8,Persistent cough and fatigue noted.
+P032,101.0,138,36.9,"Normal follow-up, patient is asymptomatic."
+P033,87.0,117,37.3,Persistent cough and fatigue noted.
+P034,,121,36.1,Persistent cough and fatigue noted.
+P035,74.0,116,37.1,Patient reports mild chest pain after walking.
+P036,106.0,109,36.7,"Sudden spike in temperature, feeling cold."
+P037,103.0,113,,"Sudden spike in temperature, feeling cold."
+P038,62.0,101,36.4,"Sudden spike in temperature, feeling cold."
+P039,96.0,139,39.1,"Feeling much better, no concerns."
+P040,66.0,124,38.1,Complaining of severe headache and blurry vision.
+P041,80.0,149,38.4,"Normal follow-up, patient is asymptomatic."
+P042,68.0,122,38.8,Experiencing dizziness and slight nausea.
+P043,98.0,122,37.7,Experiencing dizziness and slight nausea.
+P044,77.0,140,,"Sudden spike in temperature, feeling cold."
+P045,63.0,132,37.9,"Recovering well, vitals are stable."
+P046,84.0,126,,"Recovering well, vitals are stable."
+P047,73.0,101,38.6,Patient reports mild chest pain after walking.
+P048,,92,37.5,Experiencing dizziness and slight nausea.
+P049,68.0,90,36.4,"Feeling much better, no concerns."
+P050,85.0,122,37.0,Patient reports mild chest pain after walking.
+P051,61.0,129,37.3,Experiencing dizziness and slight nausea.
+P052,,99,38.3,Persistent cough and fatigue noted.
+P053,87.0,132,38.0,Patient reports mild chest pain after walking.
+P054,,133,37.2,Complaining of severe headache and blurry vision.
+P055,66.0,118,39.5,"Recovering well, vitals are stable."
+P056,103.0,102,38.1,Complaining of severe headache and blurry vision.
+P057,67.0,101,,"Feeling much better, no concerns."
+P058,106.0,120,36.4,"Feeling much better, no concerns."
+P059,94.0,135,,Patient reports mild chest pain after walking.
+P060,73.0,91,36.9,Persistent cough and fatigue noted.
+P061,76.0,140,,Complaining of severe headache and blurry vision.
+P062,95.0,139,36.7,"Sudden spike in temperature, feeling cold."
+P063,,124,37.0,Persistent cough and fatigue noted.
+P064,99.0,112,,Patient reports mild chest pain after walking.
+P065,63.0,106,39.1,Complaining of severe headache and blurry vision.
+P066,61.0,115,36.3,"Recovering well, vitals are stable."
+P067,65.0,97,37.8,"Normal follow-up, patient is asymptomatic."
+P068,101.0,118,37.4,"Recovering well, vitals are stable."
+P069,63.0,115,39.4,"Normal follow-up, patient is asymptomatic."
+P070,88.0,99,36.4,Persistent cough and fatigue noted.
+P071,77.0,115,37.4,Persistent cough and fatigue noted.
+P072,85.0,123,39.4,"Normal follow-up, patient is asymptomatic."
+P073,103.0,140,39.0,Persistent cough and fatigue noted.
+P074,93.0,130,38.9,"Feeling much better, no concerns."
+P075,69.0,96,36.9,"Sudden spike in temperature, feeling cold."
+P076,95.0,93,36.6,Patient reports mild chest pain after walking.
+P077,73.0,147,38.3,"Normal follow-up, patient is asymptomatic."
+P078,90.0,142,39.3,"Normal follow-up, patient is asymptomatic."
+P079,107.0,139,37.9,"Normal follow-up, patient is asymptomatic."
+P080,74.0,134,38.0,Experiencing dizziness and slight nausea.
+P081,67.0,100,,Complaining of severe headache and blurry vision.
+P082,73.0,118,38.7,"Recovering well, vitals are stable."
+P083,,145,36.7,Patient reports mild chest pain after walking.
+P084,99.0,125,37.1,"Recovering well, vitals are stable."
+P085,,114,37.5,"Normal follow-up, patient is asymptomatic."
+P086,75.0,110,37.8,Complaining of severe headache and blurry vision.
+P087,104.0,146,36.8,Persistent cough and fatigue noted.
+P088,77.0,125,36.4,"Normal follow-up, patient is asymptomatic."
+P089,106.0,99,38.1,"Feeling much better, no concerns."
+P090,83.0,126,37.0,Persistent cough and fatigue noted.
+P091,85.0,98,38.0,"Sudden spike in temperature, feeling cold."
+P092,84.0,113,36.5,"Sudden spike in temperature, feeling cold."
+P093,104.0,124,37.7,"Feeling much better, no concerns."
+P094,100.0,138,37.9,"Feeling much better, no concerns."
+P095,88.0,124,36.2,Patient reports mild chest pain after walking.
+P096,74.0,137,37.2,"Normal follow-up, patient is asymptomatic."
+P097,104.0,125,36.5,Experiencing dizziness and slight nausea.
+P098,60.0,107,36.2,Patient reports mild chest pain after walking.
+P099,84.0,138,39.5,"Sudden spike in temperature, feeling cold."
+P100,66.0,128,37.1,Experiencing dizziness and slight nausea.
+P101,,121,38.8,Experiencing dizziness and slight nausea.
+P102,83.0,113,36.9,"Normal follow-up, patient is asymptomatic."
+P103,60.0,112,,"Feeling much better, no concerns."
+P104,103.0,121,38.7,"Normal follow-up, patient is asymptomatic."
+P105,67.0,126,38.1,"Feeling much better, no concerns."
+P106,83.0,101,37.7,"Feeling much better, no concerns."
+P107,70.0,138,37.4,"Normal follow-up, patient is asymptomatic."
+P108,76.0,144,37.2,Complaining of severe headache and blurry vision.
+P109,67.0,102,39.3,"Recovering well, vitals are stable."
+P110,94.0,112,38.9,"Sudden spike in temperature, feeling cold."
+P111,94.0,114,39.4,"Sudden spike in temperature, feeling cold."
+P112,92.0,124,,Patient reports mild chest pain after walking.
+P113,64.0,130,38.6,"Feeling much better, no concerns."
+P114,101.0,119,39.3,"Recovering well, vitals are stable."
+P115,98.0,106,36.6,Patient reports mild chest pain after walking.
+P116,100.0,138,36.2,"Normal follow-up, patient is asymptomatic."
+P117,87.0,109,38.6,"Feeling much better, no concerns."
+P118,66.0,137,38.0,"Recovering well, vitals are stable."
+P119,68.0,114,38.9,"Recovering well, vitals are stable."
+P120,67.0,111,36.5,"Normal follow-up, patient is asymptomatic."
+P121,71.0,102,38.8,Experiencing dizziness and slight nausea.
+P122,93.0,148,36.7,Complaining of severe headache and blurry vision.
+P123,92.0,108,36.6,Persistent cough and fatigue noted.
+P124,107.0,138,36.6,Complaining of severe headache and blurry vision.
+P125,82.0,125,38.9,Patient reports mild chest pain after walking.
+P126,83.0,101,38.3,"Normal follow-up, patient is asymptomatic."
+P127,96.0,130,37.8,"Normal follow-up, patient is asymptomatic."
+P128,94.0,108,37.3,Complaining of severe headache and blurry vision.
+P129,,101,39.1,"Sudden spike in temperature, feeling cold."
+P130,99.0,98,37.4,"Normal follow-up, patient is asymptomatic."
+P131,81.0,96,38.9,Patient reports mild chest pain after walking.
+P132,86.0,117,37.5,"Normal follow-up, patient is asymptomatic."
+P133,94.0,103,37.3,Persistent cough and fatigue noted.
+P134,60.0,120,37.6,Experiencing dizziness and slight nausea.
+P135,94.0,141,37.1,Patient reports mild chest pain after walking.
+P136,96.0,108,38.6,"Sudden spike in temperature, feeling cold."
+P137,106.0,147,,Persistent cough and fatigue noted.
+P138,,136,36.8,"Feeling much better, no concerns."
+P139,,105,,"Sudden spike in temperature, feeling cold."
+P140,,142,37.3,Patient reports mild chest pain after walking.
+P141,64.0,94,37.9,Persistent cough and fatigue noted.
+P142,85.0,124,39.2,"Normal follow-up, patient is asymptomatic."
+P143,73.0,101,38.2,"Recovering well, vitals are stable."
+P144,,114,36.4,"Feeling much better, no concerns."
+P145,86.0,141,39.3,"Recovering well, vitals are stable."
+P146,68.0,148,38.2,Experiencing dizziness and slight nausea.
+P147,74.0,110,37.2,Complaining of severe headache and blurry vision.
+P148,74.0,125,36.5,"Feeling much better, no concerns."
+P149,85.0,142,38.8,Persistent cough and fatigue noted.
+P150,101.0,112,38.2,Persistent cough and fatigue noted.
+P151,,105,37.9,"Feeling much better, no concerns."
+P152,,146,39.1,"Sudden spike in temperature, feeling cold."
+P153,98.0,128,38.8,"Recovering well, vitals are stable."
+P154,108.0,134,36.5,"Sudden spike in temperature, feeling cold."
+P155,91.0,142,37.1,Persistent cough and fatigue noted.
+P156,63.0,131,36.9,"Sudden spike in temperature, feeling cold."
+P157,89.0,147,38.6,"Sudden spike in temperature, feeling cold."
+P158,96.0,128,36.1,Patient reports mild chest pain after walking.
+P159,,103,38.0,"Normal follow-up, patient is asymptomatic."
+P160,98.0,120,38.7,"Normal follow-up, patient is asymptomatic."
+P161,104.0,147,39.1,"Normal follow-up, patient is asymptomatic."
+P162,74.0,94,37.2,Complaining of severe headache and blurry vision.
+P163,102.0,124,38.9,Complaining of severe headache and blurry vision.
+P164,88.0,112,36.4,Experiencing dizziness and slight nausea.
+P165,95.0,118,39.0,"Feeling much better, no concerns."
+P166,72.0,132,36.4,Persistent cough and fatigue noted.
+P167,91.0,100,37.4,Experiencing dizziness and slight nausea.
+P168,66.0,107,38.8,"Sudden spike in temperature, feeling cold."
+P169,81.0,136,36.5,"Sudden spike in temperature, feeling cold."
+P170,87.0,101,36.8,"Feeling much better, no concerns."
+P171,61.0,98,38.5,"Sudden spike in temperature, feeling cold."
+P172,101.0,99,38.5,Experiencing dizziness and slight nausea.
+P173,104.0,147,38.2,"Normal follow-up, patient is asymptomatic."
+P174,65.0,133,38.4,Persistent cough and fatigue noted.
+P175,87.0,106,37.9,Experiencing dizziness and slight nausea.
+P176,87.0,127,36.9,Persistent cough and fatigue noted.
+P177,103.0,96,,Persistent cough and fatigue noted.
+P178,103.0,135,36.6,"Feeling much better, no concerns."
+P179,79.0,102,39.2,Experiencing dizziness and slight nausea.
+P180,89.0,129,38.0,"Normal follow-up, patient is asymptomatic."
+P181,70.0,131,37.4,"Recovering well, vitals are stable."
+P182,87.0,98,,"Recovering well, vitals are stable."
+P183,,139,,Complaining of severe headache and blurry vision.
+P184,98.0,116,,"Recovering well, vitals are stable."
+P185,,147,38.1,"Sudden spike in temperature, feeling cold."
+P186,60.0,91,,Experiencing dizziness and slight nausea.
+P187,86.0,94,38.1,"Feeling much better, no concerns."
+P188,72.0,118,36.1,Persistent cough and fatigue noted.
+P189,100.0,126,39.1,"Normal follow-up, patient is asymptomatic."
+P190,62.0,127,39.3,Experiencing dizziness and slight nausea.
+P191,98.0,108,,Patient reports mild chest pain after walking.
+P192,65.0,97,38.4,Experiencing dizziness and slight nausea.
+P193,67.0,137,39.2,"Normal follow-up, patient is asymptomatic."
+P194,86.0,134,38.5,"Recovering well, vitals are stable."
+P195,68.0,90,,Persistent cough and fatigue noted.
+P196,96.0,111,38.0,"Feeling much better, no concerns."
+P197,92.0,141,38.1,"Feeling much better, no concerns."
+P198,,106,37.5,"Normal follow-up, patient is asymptomatic."
+P199,103.0,96,38.6,"Sudden spike in temperature, feeling cold."
+P200,83.0,114,39.3,"Normal follow-up, patient is asymptomatic."
+P201,74.0,134,39.2,"Sudden spike in temperature, feeling cold."
+P202,91.0,93,37.6,Persistent cough and fatigue noted.
+P203,91.0,125,36.4,Patient reports mild chest pain after walking.
+P204,83.0,95,39.4,Experiencing dizziness and slight nausea.
+P205,100.0,149,38.9,Complaining of severe headache and blurry vision.
+P206,108.0,120,36.4,Patient reports mild chest pain after walking.
+P207,108.0,108,39.2,Patient reports mild chest pain after walking.
+P208,71.0,133,39.0,Persistent cough and fatigue noted.
+P209,98.0,143,37.8,Experiencing dizziness and slight nausea.
+P210,61.0,128,38.1,Patient reports mild chest pain after walking.
+P211,62.0,116,37.4,Complaining of severe headache and blurry vision.
+P212,108.0,99,36.2,Persistent cough and fatigue noted.
+P213,96.0,115,37.2,"Sudden spike in temperature, feeling cold."
+P214,108.0,108,38.8,Persistent cough and fatigue noted.
+P215,76.0,128,36.0,Patient reports mild chest pain after walking.
+P216,108.0,92,,"Feeling much better, no concerns."
+P217,61.0,134,,Persistent cough and fatigue noted.
+P218,,102,37.9,Complaining of severe headache and blurry vision.
+P219,87.0,139,39.2,Complaining of severe headache and blurry vision.
+P220,82.0,117,37.2,Patient reports mild chest pain after walking.
+P221,96.0,147,37.2,Patient reports mild chest pain after walking.
+P222,91.0,109,,Complaining of severe headache and blurry vision.
+P223,92.0,117,37.6,Complaining of severe headache and blurry vision.
+P224,60.0,97,36.8,"Feeling much better, no concerns."
+P225,78.0,130,37.6,Complaining of severe headache and blurry vision.
+P226,61.0,128,36.5,Experiencing dizziness and slight nausea.
+P227,103.0,90,,"Sudden spike in temperature, feeling cold."
+P228,85.0,92,37.7,"Sudden spike in temperature, feeling cold."
+P229,91.0,102,37.5,"Normal follow-up, patient is asymptomatic."
+P230,65.0,117,39.2,"Feeling much better, no concerns."
+P231,,146,37.3,"Feeling much better, no concerns."
+P232,63.0,149,38.0,Complaining of severe headache and blurry vision.
+P233,70.0,138,38.2,"Feeling much better, no concerns."
+P234,,114,36.0,"Feeling much better, no concerns."
+P235,97.0,145,,"Feeling much better, no concerns."
+P236,83.0,122,,"Normal follow-up, patient is asymptomatic."
+P237,64.0,127,39.4,Experiencing dizziness and slight nausea.
+P238,,142,36.5,Persistent cough and fatigue noted.
+P239,65.0,95,37.5,Experiencing dizziness and slight nausea.
+P240,81.0,147,36.3,Experiencing dizziness and slight nausea.
+P241,70.0,133,39.5,"Recovering well, vitals are stable."
+P242,107.0,134,37.8,"Feeling much better, no concerns."
+P243,,121,38.1,Persistent cough and fatigue noted.
+P244,,134,36.2,Patient reports mild chest pain after walking.
+P245,68.0,136,38.6,"Recovering well, vitals are stable."
+P246,65.0,110,36.7,Complaining of severe headache and blurry vision.
+P247,75.0,105,39.1,"Recovering well, vitals are stable."
+P248,,143,,Persistent cough and fatigue noted.
+P249,62.0,110,36.7,Patient reports mild chest pain after walking.
+P250,79.0,100,36.1,Patient reports mild chest pain after walking.
+P251,95.0,149,37.7,"Recovering well, vitals are stable."
+P252,78.0,126,,"Normal follow-up, patient is asymptomatic."
+P253,85.0,125,36.2,Persistent cough and fatigue noted.
+P254,62.0,124,38.7,"Recovering well, vitals are stable."
+P255,78.0,108,,Experiencing dizziness and slight nausea.
+P256,79.0,109,37.8,Experiencing dizziness and slight nausea.
+P257,91.0,146,37.5,"Recovering well, vitals are stable."
+P258,66.0,107,37.4,Persistent cough and fatigue noted.
+P259,100.0,136,38.0,Persistent cough and fatigue noted.
+P260,92.0,130,36.5,"Normal follow-up, patient is asymptomatic."
+P261,99.0,138,,Persistent cough and fatigue noted.
+P262,98.0,103,39.0,"Normal follow-up, patient is asymptomatic."
+P263,77.0,104,39.3,"Normal follow-up, patient is asymptomatic."
+P264,99.0,120,37.3,"Recovering well, vitals are stable."
+P265,60.0,90,36.9,"Feeling much better, no concerns."
+P266,70.0,142,,"Normal follow-up, patient is asymptomatic."
+P267,87.0,143,37.4,"Sudden spike in temperature, feeling cold."
+P268,,143,36.1,"Sudden spike in temperature, feeling cold."
+P269,109.0,92,36.5,Complaining of severe headache and blurry vision.
+P270,82.0,105,38.5,Experiencing dizziness and slight nausea.
+P271,90.0,112,38.3,"Sudden spike in temperature, feeling cold."
+P272,89.0,146,36.1,Patient reports mild chest pain after walking.
+P273,101.0,100,36.8,"Recovering well, vitals are stable."
+P274,94.0,101,36.8,"Feeling much better, no concerns."
+P275,66.0,99,38.4,Patient reports mild chest pain after walking.
+P276,75.0,121,36.1,"Recovering well, vitals are stable."
+P277,,105,36.4,Complaining of severe headache and blurry vision.
+P278,107.0,97,38.8,Persistent cough and fatigue noted.
+P279,108.0,127,36.6,"Sudden spike in temperature, feeling cold."
+P280,61.0,101,38.3,Patient reports mild chest pain after walking.
+P281,60.0,113,36.8,Complaining of severe headache and blurry vision.
+P282,107.0,117,36.3,"Recovering well, vitals are stable."
+P283,71.0,142,36.9,"Sudden spike in temperature, feeling cold."
+P284,64.0,97,38.5,Complaining of severe headache and blurry vision.
+P285,96.0,147,39.0,"Normal follow-up, patient is asymptomatic."
+P286,91.0,117,38.9,Patient reports mild chest pain after walking.
+P287,68.0,125,37.4,Complaining of severe headache and blurry vision.
+P288,100.0,115,38.3,Patient reports mild chest pain after walking.
+P289,94.0,97,36.7,"Recovering well, vitals are stable."
+P290,78.0,147,37.0,Complaining of severe headache and blurry vision.
+P291,107.0,149,39.1,"Normal follow-up, patient is asymptomatic."
+P292,75.0,139,36.0,Experiencing dizziness and slight nausea.
+P293,62.0,117,36.3,Patient reports mild chest pain after walking.
+P294,,117,36.7,Persistent cough and fatigue noted.
+P295,83.0,126,,"Normal follow-up, patient is asymptomatic."
+P296,92.0,130,,"Normal follow-up, patient is asymptomatic."
+P297,83.0,125,,"Feeling much better, no concerns."
+P298,,116,37.5,Complaining of severe headache and blurry vision.
+P299,108.0,143,39.1,"Recovering well, vitals are stable."
+P300,67.0,106,38.9,Complaining of severe headache and blurry vision.
+P301,95.0,98,37.2,Experiencing dizziness and slight nausea.
+P302,,122,36.9,"Recovering well, vitals are stable."
+P303,99.0,142,37.3,"Normal follow-up, patient is asymptomatic."
+P304,79.0,109,38.1,Patient reports mild chest pain after walking.
+P305,94.0,102,36.9,Patient reports mild chest pain after walking.
+P306,107.0,117,38.2,"Normal follow-up, patient is asymptomatic."
+P307,84.0,137,37.4,"Feeling much better, no concerns."
+P308,94.0,118,37.9,"Feeling much better, no concerns."
+P309,84.0,102,37.5,Persistent cough and fatigue noted.
+P310,88.0,135,37.0,"Sudden spike in temperature, feeling cold."
+P311,77.0,124,39.3,"Normal follow-up, patient is asymptomatic."
+P312,105.0,95,38.7,"Normal follow-up, patient is asymptomatic."
+P313,77.0,107,36.5,Complaining of severe headache and blurry vision.
+P314,61.0,140,39.0,Patient reports mild chest pain after walking.
+P315,94.0,94,37.7,Experiencing dizziness and slight nausea.
+P316,75.0,136,39.1,"Feeling much better, no concerns."
+P317,100.0,114,38.8,Persistent cough and fatigue noted.
+P318,95.0,91,37.5,Persistent cough and fatigue noted.
+P319,92.0,99,36.1,Complaining of severe headache and blurry vision.
+P320,63.0,145,36.9,"Sudden spike in temperature, feeling cold."
+P321,92.0,119,37.9,"Recovering well, vitals are stable."
+P322,73.0,139,,"Sudden spike in temperature, feeling cold."
+P323,80.0,148,,"Sudden spike in temperature, feeling cold."
+P324,107.0,134,36.5,Experiencing dizziness and slight nausea.
+P325,79.0,94,38.9,Experiencing dizziness and slight nausea.
+P326,67.0,144,39.4,"Normal follow-up, patient is asymptomatic."
+P327,66.0,145,,Patient reports mild chest pain after walking.
+P328,62.0,122,36.6,"Sudden spike in temperature, feeling cold."
+P329,76.0,143,37.0,Persistent cough and fatigue noted.
+P330,92.0,90,36.1,Persistent cough and fatigue noted.
+P331,,107,39.2,Experiencing dizziness and slight nausea.
+P332,71.0,121,,Persistent cough and fatigue noted.
+P333,81.0,136,38.0,Experiencing dizziness and slight nausea.
+P334,81.0,138,37.0,Patient reports mild chest pain after walking.
+P335,105.0,100,37.9,Patient reports mild chest pain after walking.
+P336,89.0,110,38.3,Patient reports mild chest pain after walking.
+P337,97.0,115,38.9,Experiencing dizziness and slight nausea.
+P338,97.0,114,36.7,"Sudden spike in temperature, feeling cold."
+P339,104.0,111,36.0,Experiencing dizziness and slight nausea.
+P340,67.0,148,,Persistent cough and fatigue noted.
+P341,86.0,116,39.2,"Normal follow-up, patient is asymptomatic."
+P342,86.0,138,39.1,"Sudden spike in temperature, feeling cold."
+P343,93.0,102,38.1,Complaining of severe headache and blurry vision.
+P344,80.0,122,38.1,"Feeling much better, no concerns."
+P345,89.0,123,38.3,Patient reports mild chest pain after walking.
+P346,92.0,130,36.6,Patient reports mild chest pain after walking.
+P347,87.0,124,39.2,"Sudden spike in temperature, feeling cold."
+P348,106.0,90,37.5,Patient reports mild chest pain after walking.
+P349,92.0,110,37.3,"Feeling much better, no concerns."
+P350,64.0,137,37.8,Complaining of severe headache and blurry vision.
+P351,107.0,144,36.2,"Normal follow-up, patient is asymptomatic."
+P352,78.0,95,36.6,"Sudden spike in temperature, feeling cold."
+P353,63.0,117,38.6,Complaining of severe headache and blurry vision.
+P354,94.0,106,36.3,"Feeling much better, no concerns."
+P355,108.0,94,38.1,Patient reports mild chest pain after walking.
+P356,76.0,120,36.9,"Feeling much better, no concerns."
+P357,103.0,94,37.4,"Recovering well, vitals are stable."
+P358,87.0,127,37.0,"Normal follow-up, patient is asymptomatic."
+P359,89.0,92,37.2,Persistent cough and fatigue noted.
+P360,88.0,142,38.5,"Feeling much better, no concerns."
+P361,105.0,112,37.0,"Normal follow-up, patient is asymptomatic."
+P362,65.0,126,38.0,Patient reports mild chest pain after walking.
+P363,94.0,142,37.7,"Normal follow-up, patient is asymptomatic."
+P364,100.0,126,38.3,Complaining of severe headache and blurry vision.
+P365,96.0,99,39.3,"Sudden spike in temperature, feeling cold."
+P366,83.0,99,,"Normal follow-up, patient is asymptomatic."
+P367,88.0,108,36.8,"Recovering well, vitals are stable."
+P368,108.0,106,36.1,Persistent cough and fatigue noted.
+P369,105.0,110,36.9,Experiencing dizziness and slight nausea.
+P370,90.0,103,38.1,Complaining of severe headache and blurry vision.
+P371,94.0,98,36.2,Patient reports mild chest pain after walking.
+P372,92.0,135,37.7,Persistent cough and fatigue noted.
+P373,80.0,90,38.1,Complaining of severe headache and blurry vision.
+P374,,140,37.2,"Sudden spike in temperature, feeling cold."
+P375,82.0,134,38.7,Experiencing dizziness and slight nausea.
+P376,92.0,102,36.4,"Normal follow-up, patient is asymptomatic."
+P377,62.0,93,36.3,"Feeling much better, no concerns."
+P378,77.0,90,38.5,Patient reports mild chest pain after walking.
+P379,84.0,138,37.7,"Feeling much better, no concerns."
+P380,101.0,129,38.4,Experiencing dizziness and slight nausea.
+P381,90.0,121,37.5,Persistent cough and fatigue noted.
+P382,62.0,123,36.9,"Normal follow-up, patient is asymptomatic."
+P383,,117,38.9,"Recovering well, vitals are stable."
+P384,105.0,120,38.8,"Feeling much better, no concerns."
+P385,83.0,97,38.4,"Recovering well, vitals are stable."
+P386,109.0,128,37.0,"Feeling much better, no concerns."
+P387,91.0,115,38.1,"Recovering well, vitals are stable."
+P388,,147,37.3,"Recovering well, vitals are stable."
+P389,81.0,123,36.3,Persistent cough and fatigue noted.
+P390,,143,39.2,"Feeling much better, no concerns."
+P391,61.0,143,36.5,Patient reports mild chest pain after walking.
+P392,,92,39.3,Patient reports mild chest pain after walking.
+P393,101.0,148,37.6,Persistent cough and fatigue noted.
+P394,61.0,139,36.6,"Sudden spike in temperature, feeling cold."
+P395,85.0,101,37.9,Patient reports mild chest pain after walking.
+P396,76.0,90,,Persistent cough and fatigue noted.
+P397,99.0,143,38.6,Complaining of severe headache and blurry vision.
+P398,92.0,133,38.8,"Recovering well, vitals are stable."
+P399,68.0,94,38.3,"Feeling much better, no concerns."
+P400,102.0,119,,Patient reports mild chest pain after walking.
+P401,107.0,119,39.0,Complaining of severe headache and blurry vision.
+P402,98.0,148,36.9,Patient reports mild chest pain after walking.
+P403,88.0,146,37.7,"Feeling much better, no concerns."
+P404,101.0,106,36.8,Patient reports mild chest pain after walking.
+P405,85.0,137,39.5,Experiencing dizziness and slight nausea.
+P406,,136,39.3,"Feeling much better, no concerns."
+P407,109.0,112,36.1,"Sudden spike in temperature, feeling cold."
+P408,84.0,104,38.5,"Feeling much better, no concerns."
+P409,83.0,126,39.2,"Sudden spike in temperature, feeling cold."
+P410,,110,36.6,"Sudden spike in temperature, feeling cold."
+P411,66.0,103,38.0,Patient reports mild chest pain after walking.
+P412,95.0,91,39.2,"Recovering well, vitals are stable."
+P413,104.0,100,36.1,Complaining of severe headache and blurry vision.
+P414,,140,38.4,Patient reports mild chest pain after walking.
+P415,60.0,128,37.0,Complaining of severe headache and blurry vision.
+P416,67.0,127,39.2,"Feeling much better, no concerns."
+P417,105.0,149,39.4,"Normal follow-up, patient is asymptomatic."
+P418,75.0,123,39.3,Experiencing dizziness and slight nausea.
+P419,73.0,127,37.7,Patient reports mild chest pain after walking.
+P420,71.0,139,39.0,Persistent cough and fatigue noted.
+P421,82.0,123,39.0,Complaining of severe headache and blurry vision.
+P422,74.0,107,37.1,Experiencing dizziness and slight nausea.
+P423,87.0,119,38.9,Persistent cough and fatigue noted.
+P424,93.0,104,36.1,"Normal follow-up, patient is asymptomatic."
+P425,61.0,116,38.1,Complaining of severe headache and blurry vision.
+P426,91.0,140,36.8,"Recovering well, vitals are stable."
+P427,82.0,123,36.4,Complaining of severe headache and blurry vision.
+P428,81.0,141,36.3,Experiencing dizziness and slight nausea.
+P429,84.0,146,38.4,Patient reports mild chest pain after walking.
+P430,81.0,127,37.2,Complaining of severe headache and blurry vision.
+P431,,122,38.5,"Feeling much better, no concerns."
+P432,108.0,113,36.2,Complaining of severe headache and blurry vision.
+P433,101.0,104,37.1,"Feeling much better, no concerns."
+P434,65.0,149,37.9,"Feeling much better, no concerns."
+P435,74.0,119,38.8,"Normal follow-up, patient is asymptomatic."
+P436,102.0,144,37.1,Complaining of severe headache and blurry vision.
+P437,96.0,131,38.2,Persistent cough and fatigue noted.
+P438,92.0,140,39.1,Complaining of severe headache and blurry vision.
+P439,67.0,106,38.2,"Normal follow-up, patient is asymptomatic."
+P440,103.0,94,36.8,"Recovering well, vitals are stable."
+P441,103.0,118,36.1,"Recovering well, vitals are stable."
+P442,64.0,93,39.0,"Recovering well, vitals are stable."
+P443,98.0,99,36.1,Persistent cough and fatigue noted.
+P444,,145,39.1,"Recovering well, vitals are stable."
+P445,65.0,106,37.9,"Feeling much better, no concerns."
+P446,104.0,99,39.3,Patient reports mild chest pain after walking.
+P447,91.0,106,38.8,"Recovering well, vitals are stable."
+P448,89.0,149,,"Feeling much better, no concerns."
+P449,106.0,109,37.2,Persistent cough and fatigue noted.
+P450,94.0,113,38.7,Persistent cough and fatigue noted.
+P451,,94,37.4,"Sudden spike in temperature, feeling cold."
+P452,75.0,123,37.7,Complaining of severe headache and blurry vision.
+P453,72.0,95,38.2,"Sudden spike in temperature, feeling cold."
+P454,109.0,142,39.1,Patient reports mild chest pain after walking.
+P455,101.0,91,39.4,Patient reports mild chest pain after walking.
+P456,89.0,102,38.7,Experiencing dizziness and slight nausea.
+P457,78.0,132,37.5,"Recovering well, vitals are stable."
+P458,76.0,132,37.5,Patient reports mild chest pain after walking.
+P459,,137,38.6,Experiencing dizziness and slight nausea.
+P460,87.0,100,36.8,Patient reports mild chest pain after walking.
+P461,85.0,140,36.4,"Normal follow-up, patient is asymptomatic."
+P462,96.0,136,37.2,Complaining of severe headache and blurry vision.
+P463,85.0,146,37.0,"Feeling much better, no concerns."
+P464,82.0,112,37.0,"Normal follow-up, patient is asymptomatic."
+P465,68.0,144,36.8,"Sudden spike in temperature, feeling cold."
+P466,71.0,105,36.1,"Sudden spike in temperature, feeling cold."
+P467,60.0,120,36.1,Complaining of severe headache and blurry vision.
+P468,60.0,100,39.5,"Normal follow-up, patient is asymptomatic."
+P469,106.0,143,37.5,Patient reports mild chest pain after walking.
+P470,93.0,105,37.3,"Sudden spike in temperature, feeling cold."
+P471,91.0,97,38.4,Complaining of severe headache and blurry vision.
+P472,107.0,93,36.8,Experiencing dizziness and slight nausea.
+P473,,129,39.3,Complaining of severe headache and blurry vision.
+P474,99.0,93,38.8,"Recovering well, vitals are stable."
+P475,,145,36.3,"Feeling much better, no concerns."
+P476,60.0,114,37.5,Persistent cough and fatigue noted.
+P477,75.0,92,39.1,"Sudden spike in temperature, feeling cold."
+P478,98.0,121,,"Normal follow-up, patient is asymptomatic."
+P479,64.0,92,37.6,Patient reports mild chest pain after walking.
+P480,81.0,116,38.1,"Normal follow-up, patient is asymptomatic."
+P481,88.0,118,36.6,"Normal follow-up, patient is asymptomatic."
+P482,62.0,121,39.5,Patient reports mild chest pain after walking.
+P483,71.0,139,36.8,"Sudden spike in temperature, feeling cold."
+P484,85.0,147,39.3,"Normal follow-up, patient is asymptomatic."
+P485,75.0,140,38.3,Experiencing dizziness and slight nausea.
+P486,96.0,108,38.1,Patient reports mild chest pain after walking.
+P487,81.0,110,37.8,"Feeling much better, no concerns."
+P488,88.0,94,36.8,"Normal follow-up, patient is asymptomatic."
+P489,73.0,107,36.6,Complaining of severe headache and blurry vision.
+P490,87.0,117,36.8,"Sudden spike in temperature, feeling cold."
+P491,64.0,131,36.7,Complaining of severe headache and blurry vision.
+P492,,111,38.7,Complaining of severe headache and blurry vision.
+P493,108.0,110,37.2,"Feeling much better, no concerns."
+P494,89.0,95,36.2,"Feeling much better, no concerns."
+P495,105.0,90,,Experiencing dizziness and slight nausea.
+P496,64.0,94,,Complaining of severe headache and blurry vision.
+P497,71.0,130,,"Recovering well, vitals are stable."
+P498,75.0,101,39.5,Experiencing dizziness and slight nausea.
+P499,85.0,115,36.6,"Sudden spike in temperature, feeling cold."
+P500,85.0,135,37.4,Patient reports mild chest pain after walking.
