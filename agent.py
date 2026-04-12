@@ -33,7 +33,7 @@ tools = [
         description="Check if a column needs imputation. Input: column name string."
     ),
     Tool(
-        ame="DataCleaner", 
+        name="DataCleaner", 
         func=apply_cleaning, 
         description="Apply median/zero/mode imputation."
     )
