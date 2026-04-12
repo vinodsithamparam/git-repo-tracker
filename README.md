@@ -35,3 +35,8 @@ This project uses a **ReAct Agent** for intelligent data imputation and a **Dire
 4. **Execute the agent**
    ```bash
    python agent.py
+
+## 🖥️ Example Output
+<img width="896" height="322" alt="image" src="https://github.com/user-attachments/assets/1a95145d-47e4-4940-b173-27da6f6a1917" />
+<img width="896" height="405" alt="image" src="https://github.com/user-attachments/assets/c56eebd2-1f59-4649-b326-2661fa4fc549" />
+
